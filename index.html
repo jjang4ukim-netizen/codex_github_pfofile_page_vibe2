@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="문제를 제품으로 바꾸는 개발자 포트폴리오"
+    />
+    <meta property="og:title" content="Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="웹, 데이터, 자동화 경험을 담은 개발자 포트폴리오"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero-workspace.png" />
+    <title>Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="맨 위로 이동">
+        <span class="brand-mark">D</span>
+        <span>Developer</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-media"
+          src="assets/hero-workspace.png"
+          alt="코딩 작업 공간과 제품 인터페이스가 겹쳐진 포트폴리오 히어로 이미지"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Full-stack Developer Portfolio</p>
+          <h1 id="hero-title">문제를 구조화하고, 제품으로 완성하는 개발자</h1>
+          <p class="hero-copy">
+            사용자 흐름, 안정적인 백엔드, 자동화된 운영을 함께 설계합니다.
+            빠르게 만들고 오래 유지되는 소프트웨어를 지향합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">프로젝트 보기</a>
+            <a class="button secondary" href="mailto:hello@example.com">이메일 보내기</a>
+          </div>
+          <dl class="hero-stats" aria-label="핵심 지표">
+            <div>
+              <dt>12+</dt>
+              <dd>Shipped Projects</dd>
+            </div>
+            <div>
+              <dt>5yr</dt>
+              <dd>Product Experience</dd>
+            </div>
+            <div>
+              <dt>3</dt>
+              <dd>Main Stacks</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro" aria-labelledby="intro-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="intro-title">작게 검증하고 크게 확장합니다.</h2>
+        </div>
+        <div class="intro-grid">
+          <p>
+            저는 복잡한 요구사항을 명확한 인터페이스와 안정적인 시스템으로
+            정리하는 일을 좋아합니다. 프론트엔드의 사용성, API 설계, 데이터
+            흐름, 배포 자동화를 연결해 실제 사용자가 체감하는 품질을 만듭니다.
+          </p>
+          <p>
+            새 기능을 빠르게 실험하되, 테스트와 문서화로 팀이 계속 움직일 수
+            있는 기반을 남깁니다. 현재 관심사는 AI 기반 업무 자동화, 접근성,
+            관찰 가능한 서비스 운영입니다.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="projects-title">최근 프로젝트</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Web App</span>
+              <span>2026</span>
+            </div>
+            <h3>TeamFlow Dashboard</h3>
+            <p>
+              SaaS 운영팀을 위한 업무 현황 대시보드입니다. 실시간 필터링,
+              권한별 뷰, 지표 요약 위젯을 구현했습니다.
+            </p>
+            <ul class="tag-list">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>REST API</li>
+            </ul>
+          </article>
+
+          <article class="project-card featured">
+            <div class="project-meta">
+              <span>Automation</span>
+              <span>2025</span>
+            </div>
+            <h3>Ops Pilot</h3>
+            <p>
+              반복 리포트와 알림 업무를 자동화한 내부 도구입니다. 수집, 검증,
+              발송 과정을 파이프라인으로 묶어 운영 시간을 줄였습니다.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Mobile Web</span>
+              <span>2024</span>
+            </div>
+            <h3>Learning Kit</h3>
+            <p>
+              학습 콘텐츠를 카드 단위로 탐색하는 모바일 웹 서비스입니다.
+              오프라인 캐싱과 읽기 진행률 동기화를 설계했습니다.
+            </p>
+            <ul class="tag-list">
+              <li>Next.js</li>
+              <li>Supabase</li>
+              <li>PWA</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2 id="skills-title">기술 스택과 일하는 방식</h2>
+        </div>
+        <div class="skill-columns">
+          <div>
+            <h3>Frontend</h3>
+            <p>React, Next.js, TypeScript, 반응형 UI, 접근성, 디자인 시스템</p>
+          </div>
+          <div>
+            <h3>Backend</h3>
+            <p>Node.js, Python, FastAPI, PostgreSQL, 인증, API 설계</p>
+          </div>
+          <div>
+            <h3>Delivery</h3>
+            <p>GitHub Actions, 테스트 자동화, 배포 파이프라인, 모니터링</p>
+          </div>
+          <div>
+            <h3>Product</h3>
+            <p>요구사항 정리, 빠른 프로토타입, 데이터 기반 개선, 문서화</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">경험 타임라인</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time>2024 - Now</time>
+            <div>
+              <h3>Product Engineer</h3>
+              <p>
+                고객 피드백을 기능 단위로 분해하고, 실험부터 배포까지 이어지는
+                제품 개발 사이클을 담당했습니다.
+              </p>
+            </div>
+          </li>
+          <li>
+            <time>2022 - 2024</time>
+            <div>
+              <h3>Frontend Developer</h3>
+              <p>
+                디자인 시스템과 대시보드 UI를 구축하며 성능 개선과 접근성
+                기준을 팀의 기본값으로 정착시켰습니다.
+              </p>
+            </div>
+          </li>
+          <li>
+            <time>2020 - 2022</time>
+            <div>
+              <h3>Software Developer</h3>
+              <p>
+                내부 운영 도구, 데이터 처리 스크립트, 관리자 페이지를 만들며
+                실무 자동화 경험을 쌓았습니다.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">같이 만들고 싶은 문제가 있다면 이야기해요.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+          <a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Developer Portfolio. Built for GitHub Pages.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
